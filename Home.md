@@ -1,7 +1,7 @@
 
 
 # Table of contents
-* [Introduction](Introduction)
+* [Motivation](Motivation)
 * [Setting up your system](Setting-up-your-system)
 * [Redpitaya & Zynq architecture](Redpitaya-&-Zynq-architecture)
 * Tutorials:
