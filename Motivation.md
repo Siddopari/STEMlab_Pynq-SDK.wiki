@@ -1,7 +1,7 @@
 # Inspiration behind this fork
-This particular repo will aim to provide VIVADO and SDK-based solutions, initially fully following the PYNQ-based method of execution.
+This particular repo. will aim to provide VIVADO and SDK-based solutions, initially fully following the PYNQ-based method of execution.
 
-## The motivation behind the Mother Repository by Dr. Pau Gómez
+## The motivation behind the Main Repository by Dr. Pau Gómez
 I discovered my passion for FPGAs during my PhD in (quantum) physics. The first months were quite challenging,where learning VHDL/Verilog, understanding the chipset architecture and using the vast Xilinx/Intel toolchain involved a steep initial learning curve and a significant amount of frustration. In fact, one of the biggest limitation was the lack of simple programming examples and hands-on tutorials. But once these hurdles were overcome, I became capable of designing my own signal generation/acquisition systems and I replaced multiple of the old OP-27 circuits with an FPGA running a few lines of code.
 
 ## About these notes
